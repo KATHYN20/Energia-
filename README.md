@@ -29,6 +29,15 @@ A plataforma resolve a dificuldade de consumidores residenciais que só conhecem
 - 🌱 **Simulação Rápida e Pegada de Carbono** — Simula o impacto de horas extras de eletrodomésticos na fatura e exibe a emissão/economia de $\text{CO}_2$ baseada no fator do Sistema Interligado Nacional (SIN).
 
 ---
+---
+
+## 📸 Capturas de Tela
+
+### Tela Principal e Projeção de Consumo
+![Tela Principal](docs/tela-principal.png)
+
+### Simulação Rápida e Acessibilidade
+![Simulação Rápida](docs/simulacao-rapida.png)
 
 ## 🛠️ Tecnologias Utilizadas
 
