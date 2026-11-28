@@ -37,7 +37,7 @@ A plataforma resolve a dificuldade de consumidores residenciais que só conhecem
 ![Tela Principal](docs/1docs/tela-principal.png.png)
 
 ### Simulação Rápida e Acessibilidade
-![Simulação Rápida](docs/1docs/simulacao-rapida.png.png)
+![Simulação Rápida](docs/1docs/simulação-rapida.png.png)
 
 ## 🛠️ Tecnologias Utilizadas
 
