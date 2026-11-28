@@ -34,10 +34,10 @@ A plataforma resolve a dificuldade de consumidores residenciais que só conhecem
 ## 📸 Capturas de Tela
 
 ### Tela Principal e Projeção de Consumo
-![Tela Principal](docs/tela-principal.png)
+![Tela Principal](docs/1docs/tela-principal.png.png)
 
 ### Simulação Rápida e Acessibilidade
-![Simulação Rápida](docs/simulacao-rapida.png)
+![Simulação Rápida](docs/1docs/simulacao-rapida.png.png)
 
 ## 🛠️ Tecnologias Utilizadas
 
